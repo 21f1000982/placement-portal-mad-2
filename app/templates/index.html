@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Placement Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+  <!-- Vue 3 & Vue Router -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="https://unpkg.com/vue-router@4/dist/vue-router.global.js"></script>
+
+  <style>
+    body { font-family: 'DM Sans', sans-serif; background-color: #f5f5f0; }
+    h1, h2, h3, h4, h5, .brand { font-family: 'DM Serif Display', serif; }
+  </style>
+</head>
+<body>
+
+<div id="app">
+  <router-view></router-view>
+</div>
+
+<!-- API Helper -->
+<script src="/static/js/api.js"></script>
+
+<!-- Shared State -->
+<script src="/static/js/state.js"></script>
+
+<!-- Auth Views -->
+<script src="/static/js/views/auth/Login.js"></script>
+<script src="/static/js/views/auth/StudentRegister.js"></script>
+<script src="/static/js/views/auth/CompanyRegister.js"></script>
+
+<!-- Admin Views -->
+<script src="/static/js/views/admin/AdminLayout.js"></script>
+<script src="/static/js/views/admin/AdminDashboard.js"></script>
+<script src="/static/js/views/admin/AdminCompanies.js"></script>
+<script src="/static/js/views/admin/AdminDrives.js"></script>
+<script src="/static/js/views/admin/AdminStudents.js"></script>
+<script src="/static/js/views/admin/AdminApplications.js"></script>
+
+<!-- Company Views -->
+<script src="/static/js/views/company/CompanyLayout.js"></script>
+<script src="/static/js/views/company/CompanyDashboard.js"></script>
+<script src="/static/js/views/company/CompanyDrives.js"></script>
+<script src="/static/js/views/company/CompanyLayout.js"></script>
+<script src="/static/js/views/company/CompanyDashboard.js"></script>
+<script src="/static/js/views/company/CompanyDrives.js"></script>
+
+<!-- Student Views -->
+<script src="/static/js/views/student/StudentLayout.js"></script>
+<script src="/static/js/views/student/StudentDashboard.js"></script>
+<script src="/static/js/views/student/StudentDrives.js"></script>
+<script src="/static/js/views/student/StudentApplications.js"></script>
+<script src="/static/js/views/student/StudentProfile.js"></script>
+
+<!-- Router + App Init -->
+<script src="/static/js/main.js"></script>
+
+<!-- Bootstrap JS (required for dropdowns, modals) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
